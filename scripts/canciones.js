@@ -880,7 +880,7 @@
     },
     "Adviento 1 B": {
       "ruta": "Salmos/badv1.html",
-      "tono": "RE"
+      "tono": "SIm"
     },
     "Adviento 2 B": {
       "ruta": "Salmos/badv2.html",

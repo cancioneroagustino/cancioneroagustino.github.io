@@ -37,8 +37,8 @@
       "ruta": "Entrada/Angeles de Dios.html",
       "tono": "RE"
     },
-    "Caminaré": {
-      "ruta": "Entrada/Caminaré.html",
+    "Caminaré en presencia del Señor": {
+      "ruta": "Entrada/Caminaré en presencia del Señor.html",
       "tono": "REm"
     },
     "Canta Iglesia": {
@@ -684,7 +684,7 @@
     },
     "Domingo 24 B": {
       "ruta": "Salmos/bdom24.html",
-      "tono": "DO"
+      "tono": "RE"
     },
     "Domingo 25 B": {
       "ruta": "Salmos/bdom25.html",

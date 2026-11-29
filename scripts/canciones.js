@@ -700,19 +700,19 @@
     },
     "Domingo 28 B": {
       "ruta": "Salmos/bdom28.html",
-      "tono": "DO"
+      "tono": "RE"
     },
     "Domingo 29 B": {
       "ruta": "Salmos/bdom29.html",
-      "tono": "DO"
+      "tono": "SOL"
     },
     "Domingo 30 B": {
       "ruta": "Salmos/bdom30.html",
-      "tono": "DO"
+      "tono": "RE"
     },
     "Domingo 31 B": {
       "ruta": "Salmos/bdom31.html",
-      "tono": "DO"
+      "tono": "MIm"
     },
     "Domingo 32 B": {
       "ruta": "Salmos/bdom32.html",
@@ -720,11 +720,11 @@
     },
     "Domingo 33 B": {
       "ruta": "Salmos/bdom33.html",
-      "tono": "DO"
+      "tono": "MIm"
     },
     "Domingo 34 B (Cristo Rey)": {
       "ruta": "Salmos/bdom34.html",
-      "tono": "DO"
+      "tono": "RE"
     },
 
 
@@ -1012,7 +1012,7 @@
     },
     "Dom 5 cuaresma C": {
       "ruta": "Salmos/ccuaresma5.html",
-      "tono": "LA"
+      "tono": "RE"
     },
     "Domingo de Ramos": {
       "ruta": "Salmos/domramos.html",

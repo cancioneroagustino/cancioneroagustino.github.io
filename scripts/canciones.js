@@ -1164,7 +1164,7 @@
     },
     "Corpus Christi C": {
       "ruta": "Salmos/ccorpuschristi.html",
-      "tono": "RE"
+      "tono": "DO"
     },
     "Sagrado Corazón A": {
       "ruta": "Salmos/asagradocorazon.html",

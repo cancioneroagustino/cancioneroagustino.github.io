@@ -908,7 +908,7 @@
     },
     "Adviento 4 C": {
       "ruta": "Salmos/cadv4.html",
-      "tono": "LAm"
+      "tono": "SIm"
     },
     "Navidad (Misa de la noche)": {
       "ruta": "Salmos/navnoche.html",

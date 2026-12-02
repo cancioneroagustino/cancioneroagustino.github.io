@@ -684,7 +684,7 @@
     },
     "Domingo 24 B": {
       "ruta": "Salmos/bdom24.html",
-      "tono": "RE"
+      "tono": "DO"
     },
     "Domingo 25 B": {
       "ruta": "Salmos/bdom25.html",
@@ -976,7 +976,7 @@
     },
     "Dom 1 cuaresma B": {
       "ruta": "Salmos/bcuaresma1.html",
-      "tono": "DO"
+      "tono": "FA#m"
     },
     "Dom 2 cuaresma B": {
       "ruta": "Salmos/bcuaresma2.html",
@@ -984,15 +984,15 @@
     },
     "Dom 3 cuaresma B": {
       "ruta": "Salmos/bcuaresma3.html",
-      "tono": "DO"
+      "tono": "RE"
     },
     "Dom 4 cuaresma B": {
       "ruta": "Salmos/bcuaresma4.html",
-      "tono": "DO"
+      "tono": "MIm"
     },
     "Dom 5 cuaresma B": {
       "ruta": "Salmos/bcuaresma5.html",
-      "tono": "DO"
+      "tono": "SIm"
     },
     "Dom 1 cuaresma C": {
       "ruta": "Salmos/ccuaresma1.html",
@@ -1017,6 +1017,18 @@
     "Domingo de Ramos": {
       "ruta": "Salmos/domramos.html",
       "tono": "DO#m"
+    },
+    "Lunes Santo": {
+      "ruta": "Salmos/lunessanto.html",
+      "tono": "FA#m"
+    },
+    "Martes Santo": {
+      "ruta": "Salmos/martessanto.html",
+      "tono": "MIm"
+    },
+    "Miércoles Santo": {
+      "ruta": "Salmos/miercolessanto.html",
+      "tono": "MI"
     },
     "Misa crismal": {
       "ruta": "Salmos/misacrismal.html",
@@ -1060,7 +1072,7 @@
     },
     "Vigilia Pascual 7": {
       "ruta": "Salmos/vp7.html",
-      "tono": "MIm"
+      "tono": "DO"
     },
     "Vigilia Pascual Epístola": {
       "ruta": "Salmos/vpepistola.html",
@@ -1096,7 +1108,8 @@
     },
     "Domingo 3 de pascua B": {
       "ruta": "Salmos/bpascua3.html",
-      "tono": "DO"
+      "tono": "LA",
+      "capo": "1"
     },
     "Domingo 4 de pascua B": {
       "ruta": "Salmos/bpascua4.html",
@@ -1220,6 +1233,10 @@
     },
     "4-septiembre: Nuestra Sra Madre de la Consolación": {
       "ruta": "Salmos/ntasradelaconsolacion.html",
+      "tono": "DO"
+    },
+    "10-septiembre: Natividad de la Santísima Virgen María": {
+      "ruta": "Salmos/natividadvm.html",
       "tono": "DO"
     },
     "10-septiembre: San Nicolás de Tolentino": {

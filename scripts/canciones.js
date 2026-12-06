@@ -1265,7 +1265,7 @@
     },
     "8-diciembre: Inmaculada Concepción de la Virgen María": {
       "ruta": "Salmos/inmaculadaconcepcion.html",
-      "tono": "FA#m"
+      "tono": "DO"
     }
   },
 
@@ -3050,6 +3050,10 @@
       "ruta": "Comunión/Ven, Señor Jesús (Maranathá).html",
       "tono": "FA"
     },
+    "Ven Señor mi Dios": {
+      "ruta": "Comunión/Ven Señor mi Dios.html",
+      "tono": "MI"
+    },
     "Ven y ámame": {
       "ruta": "Comunión/Ven y ámame.html",
       "tono": "LA"
@@ -3636,6 +3640,10 @@
     "Regina coeli (Marcelo Cid)": {
       "ruta": "Marianos/Regina coeli (Marcelo Cid).html",
       "tono": "REm"
+    },
+    "Reina de Chile": {
+      "ruta": "Marianos/Reina de Chile.html",
+      "tono": "FA#m"
     },
     "Reina del cielo (cueca)": {
       "ruta": "Marianos/Reina del cielo (cueca).html",

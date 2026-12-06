@@ -2964,6 +2964,10 @@
       "ruta": "Comunión/Tiempo de Dios.html",
       "tono": "RE"
     },
+    "Toda la tierra espera": {
+      "ruta": "Comunión/Toda la tierra espera.html",
+      "tono": "RE"
+    },
     "Todo en esta vida": {
       "ruta": "Comunión/Todo en esta vida.html",
       "tono": "MI"
